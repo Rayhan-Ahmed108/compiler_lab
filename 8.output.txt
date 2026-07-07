@@ -1,0 +1,5 @@
+kajdsh : Identifier
+asjkd : Identifier
+23khn : Invalid Lexeme
+89ds : Invalid Lexeme
+asjkd.2389 : Invalid Lexeme

@@ -1,0 +1,5 @@
+undefined
+undefined
+23.23 is : float number
+0.27837 is : double number
+0.98 is : float number

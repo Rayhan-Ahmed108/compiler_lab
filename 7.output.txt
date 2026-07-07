@@ -1,0 +1,4 @@
+jkahsd is : Identifier 
+239874 : Constant
+jhb2b34 is : Identifier 
+978dc : Invalid Lexeme

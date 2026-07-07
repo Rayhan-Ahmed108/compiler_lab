@@ -1,0 +1,6 @@
+jhsdf is : integer variable
+w084ruj is : undifined
+wej is : undifined
+234423 is : Long int
+239 is : Short int
+ljkdsfj is : integer variable

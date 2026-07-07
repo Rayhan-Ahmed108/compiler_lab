@@ -1,0 +1,6 @@
+Number of vowels: 18
+The vowels are: uuieueooueieeEieei
+Number of consonants: 28
+The consonants are: MnmnsthstdntfCmptrScncngnrng
+Words started with vowel:  is of Engineering
+Words started with consonant:  Munmun the student Computer Science 

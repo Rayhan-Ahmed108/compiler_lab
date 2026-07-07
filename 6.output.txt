@@ -1,0 +1,23 @@
+ch_a is : Character Variable
+ch_A9 is : Character Variable
+ch_is : undefined
+ch_@is : undefined
+ch_abc123 is : Character Variable
+bn_a is : Binary Variable
+bn_A1 is : Binary Variable
+bn_is : undefined
+bn_# is : Binary Variable
+bn_abc123 is : Binary Variable
+00 is : Binary number
+01 is : Binary number
+0110is : undefined
+010101is : undefined
+0is : undefined
+1is : undefined
+10is : undefined
+1010is : undefined
+0012is : undefined
+00a is : Binary number
+hellois : undefined
+@is : undefined
+123is : undefined
