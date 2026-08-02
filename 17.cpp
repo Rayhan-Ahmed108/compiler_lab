@@ -94,7 +94,7 @@ for(char ch : s) {
             while(!stk.empty() and stk.top() == "else") {
                 postfix += '?';
                 stk.pop();
-                //stk.pop();
+                stk.pop();
             }
         }
         temp = "";

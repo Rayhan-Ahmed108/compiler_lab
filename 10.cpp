@@ -53,6 +53,7 @@ string s1 = "", input;
  }
 
 void sol() {
+freopen("10.input.txt", "r", stdin);
 string s;
 int n;
 cin >> n;
@@ -70,7 +71,7 @@ for(int i = 0; !(input.empty()); i++) {
     //and input theke erase hoitese
     s1 += input[0];
     input.erase(0, 1);
-    cout << left << setw(13) << "$" + s1<< right << setw(13) << input + "$" << right<< "         Shift " << s1.back() << "\n";
+    cout << left << setw(13) << "$" + s1 << right << setw(13) << input + "$" << right<< "         Shift " << s1.back() << "\n";
     //reduce hoitese
     reduce();
 }
@@ -85,7 +86,6 @@ else {
 int32_t main() {
     
     FAST_IO
-    freopen("10.input.txt", "r", stdin);
     // freopen("output.txt", "w", stdout);
     // int t;
     // cin >> t;
